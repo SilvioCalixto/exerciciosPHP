@@ -187,3 +187,58 @@ function verificarPar($num) {
         return "O número é impar";
     }
 }
+
+//13.Leia dois números e exiba o maior deles.
+
+function maiorNumero($num1,$num2) {
+    if($num1 > $num2) {
+        return "$num1 É maior que $num2.";
+    }else {
+        return "$num2 É maior que $num1.";
+    }
+}
+
+// 14.Imprima os números de 1 a 100 com para. 
+
+function imprimirNumero() {
+    for($i=1;$i <= 100;$i++) {
+        echo $i;
+        echo " ";
+    }
+}
+
+//15.Leia três valores e verifique se formam um triângulo. Classifique como equilátero, isósceles ou escaleno.
+
+function verificarTriangulo($valor1,$valor2,$valor3) {
+    if($valor1 + $valor2 > $valor3 || $valor1 + $valor3 > $valor2 || $valor2 + $valor3 > $valor1){
+        if($valor1 == $valor2 && $valor1 == $valor3) {
+            return "Triângulo Equilátero";
+        }
+        else if ($valor1 == $valor2 || $valor1 == $valor3 || $valor2 == $valor3){
+            return "Triângulo Isósceles";
+        }else {
+            return "Triângulo Escaleno";
+        }
+
+    }else {
+        return "Valores não formam um triângulo.";
+    }
+}
+
+// 16.Verifique se um número é múltiplo de 3 e de 5 ao mesmo tempo. 
+
+function verificarMultiplo($num) {
+    if($num % 3 == 0 && $num % 5 == 0) {
+        return "$num é múltiplo de três e cinco";
+    }else {
+        return "$num não é múltiplo de três e cinco";
+    }
+}
+
+// 17.Leia idades com enquanto até uma idade negativa ser digitada. Mostre a média. 
+
+function idadeNegativa($idade) {
+    do {
+        
+    }while ($idade < 0);
+}
