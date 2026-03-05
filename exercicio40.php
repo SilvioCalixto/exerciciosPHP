@@ -21,26 +21,25 @@
         <div id="form">
             
             <form method="POST">
-                <label>Primeiro Número: </label>
-                <input type="number" name="primeiroNumero" id="primeiroNumero"/>
+                <?php
+                  for($i = 1;$i <= 10;$i++){
+                    echo "Valor $i: ";
+                    echo "<br>";
+                    echo "<input type='number' name='valores[]'><br>";
+                  }
+                ?>
+                <button type="submit">Calcular</button>
                 <br><br>
-                <label>Segundo Número: </label>
-                <input type="number" name="segundoNumero" id="segundoNumero"/>
-                <br><br>
-                <button type="submit">Calcular
-                    <?php
-                        $num1 = $_POST["primeiroNumero"];
-                        $num2 = $_POST["segundoNumero"];
-                        //fazer operação
-                        $resultado = exercicio01($num1,$num2);
-                    ?>
-                </button>
-                <br>
                 <h3>
                     <?php
-                        echo $resultado;
+                        $resultado = '';
+                        if (isset($_POST["valores"])) {
+                          $valores = $_POST["valores"];
+                          $resultado = calcularMedias($valores);
+                          }
                     ?>
                 </h3>
+                <br>
                 <br>
             </form>
             <br><br>

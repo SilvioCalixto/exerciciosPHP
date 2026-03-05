@@ -239,6 +239,68 @@ function verificarMultiplo($num) {
 
 function idadeNegativa($idade) {
     do {
+        echo '
+            <form method="POST">
+                <label>Idade: </label>
+                <input type="number" name="idade">
+                <input type="submit" value="Enviar">
+            </form>
+            ';
         
     }while ($idade < 0);
+}
+
+//18. Leia 10 valores e calcule a média. Mostre os que estão acima dela. 
+
+function calcularMedias( array $valores) {
+    $soma = 0;
+    $media = 0;
+    for($i = 0;$i < count($valores);$i++){
+        $soma += (float)$valores[$i];
+    }
+    $media = $soma / count($valores);
+    return "A média é de $media.";
+
+}
+
+//19. Leia 10 números inteiros e armazene em um vetor. Mostre os pares. 
+
+function mostrarPares(array $numeros) {
+
+    foreach($numeros as $numero) {
+        if ($numero % 2 == 0) {
+            echo "$numero é par. <br>";
+        }
+    }
+}
+
+//20. Crie dois vetores de 10 posições e preencha um com a soma e outro com a multiplicação entre eles.
+
+function multiplicarSomarVetor($vetor1,$vetor2) {
+    $soma = [];
+    $multi = [];
+    for($i = 0;$i < count($vetor1);$i++){
+
+        $soma[$i] = $vetor1[$i] + $vetor2[$i];
+        echo " $vetor1[$i] + $vetor2[$i] = $soma[$i] <br>";
+        $multi[$i] = $vetor1[$i] * $vetor2[$i];
+        echo " $vetor1[$i] * $vetor2[$i] = $soma[$i]";
+    }
+}
+
+//21. Leia 15 números e mostre quantos são negativos. 
+
+function mostrarNegativos( array $vetor) {
+    foreach($vetor as $i) {
+        if ($i < 0 ) {
+            echo "$i é um número negativo.";
+            echo"<br>";
+        }
+    }
+}
+
+//22.Calcule a diferença entre o maior e o menor número de um vetor de 8 elementos. 
+
+function maiorMenorVetor($vetor) {
+    foreach($vetor as )
 }
