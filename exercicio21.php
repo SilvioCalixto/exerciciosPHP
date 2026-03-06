@@ -13,7 +13,7 @@
         <div class="img">
             <h1>Exercício 21</h1>
             <br>
-            <h2></h2>
+            <h2>Leia 15 números e mostre quantos são negativos</h2>
             <br><br>
             <img src="img/Practicas-Programador-PHP-en-Sevilla.png" alt="">
         </div>

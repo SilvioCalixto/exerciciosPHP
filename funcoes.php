@@ -302,5 +302,110 @@ function mostrarNegativos( array $vetor) {
 //22.Calcule a diferença entre o maior e o menor número de um vetor de 8 elementos. 
 
 function maiorMenorVetor($vetor) {
-    foreach($vetor as )
+    $maior = $vetor[0];
+    $menor = $vetor[0];
+
+    foreach($vetor as $i) {
+        
+
+        if($i < $menor) {
+            $menor = $i;
+        }
+        if($i > $maior) {
+            $maior = $i;
+        }
+
+    }
+    $dif = $maior - $menor;
+    echo "$maior é o maior número do vetor, $menor é o menor e a diferença entre ambos é $dif.";
+}
+
+//23.Leia 10 números e armazene apenas os que forem múltiplos de 5. 
+
+function multiplosCinco($vetor) {
+    $mult = [];
+    foreach($vetor as $i) {
+        if ($i % 5 == 0) {
+            $mult[] = $i;
+        }
+        
+    }
+    print_r($mult);
+}
+
+// 24. Leia 8 números e exiba o maior valor e sua posição. 
+
+function maiorValor($vetor) {
+    $maior = $vetor[0];
+    $posicao = 0;
+    for($i = 0;$i < count($vetor);$i++) {
+        if($i > $maior) {
+            $maior = $vetor[$i];
+            $posicao = $i;
+        }
+    }
+    echo "O maior número é $maior  e sua posição é $i";
+}
+
+//25.Crie uma matriz 4x4. 
+
+function mostrarMatriz($matriz) {
+    for($i = 0;$i < count($matriz);$i++){
+        for($j = 0;$j < count($matriz);$j++){
+            echo $matriz[$i][$j]." ";
+        }
+        echo "<br>";
+    }
+}
+
+//26.Crie uma matriz identidade 4x4. 
+
+function matrizIdentidade() {
+    for($i = 0;$i < 5;$i++){
+        for($j = 0;$j < 5;$j++) {
+            if($i == $j) {
+                $matriz[$i][$j] = 1;
+            }else {
+                $matriz[$i][$j] = 0;
+            }
+        }
+    }
+    echo mostrarMatriz($matriz);
+}
+
+//27.Leia uma matriz 3x3 e imprima sua diagonal principal. 
+
+function exibirDiagonal($matriz) {
+    echo mostrarMatriz($matriz);
+    echo "<br>";
+    for($i = 0;$i < count($matriz);$i++) {
+        for($j = 0;$j < count($matriz);$j++){
+            if($i == $j) {
+                echo $matriz[$i][$j]." ";
+            }
+        }
+    }
+
+}
+
+//28.Leia uma matriz 4x4 e exiba a maior linha (com maior soma). 
+
+function maiorLinha($matriz) {
+    echo mostrarMatriz($matriz);
+    echo "<br>";
+    $linha1 = 0;
+    $linha2 = 0;
+    $linha3 = 0;
+    for($i = 0;$i < count($matriz);$i++) {
+        for($j = 0;$j <count($matriz);$j++){
+            if ($i == 0){
+                $linha1 +=  $matriz[$i][$j];
+            }
+            else if($i == 1){
+                $linha2 += $matriz[$i][$j];
+            }else{
+                $linha3 += $matriz[$i][$j];
+            }
+        }
+    }
 }
