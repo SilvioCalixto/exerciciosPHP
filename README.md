@@ -1,28 +1,24 @@
-# exerciciosPHP
+# Exercícios de PHP
 
-Projeto próprio de estudo e portfólio.
+Coleção de exercícios de lógica de programação resolvidos em PHP, cada um em sua própria página com formulário.
 
-## Tecnologias
+São os arquivos `exercicio01.php` a `exercicio28.php`, mais o `exercicio40.php`, ligados pelo menu em `index.php`. Os temas vão do básico — operações com dois números, ano bissexto, idade para votar, média — até triângulos, vetores e matrizes. Boa parte das regras fica centralizada em `funcoes.php`, que as páginas incluem e chamam com os valores enviados pelo formulário (POST).
 
-- PHP
+## Stack
 
-## Estrutura
+- PHP puro, sem framework e sem banco de dados
+- HTML e CSS (`css/style.css`) para as páginas e formulários
 
-- `css`
-- `exercicio01.php`
-- `exercicio02.php`
-- `exercicio03.php`
-- `exercicio04.php`
-- `exercicio05.php`
-- `exercicio06.php`
-- `exercicio07.php`
-- `exercicio08.php`
-- `exercicio09.php`
-- `exercicio10.php`
-- `exercicio11.php`
+## Como rodar
 
-## Autor
+```bash
+php -S localhost:8000
+```
 
-Silvio Calixto da Silva — desenvolvedor em transição para TI, concluindo Análise e Desenvolvimento de Sistemas na FATEC.
-LinkedIn: https://www.linkedin.com/in/silviocalixto/
-Portfólio: https://novadev.site.je/
+Na raiz do repositório, e depois abra `http://localhost:8000/index.php` para escolher o exercício.
+
+## Estado do projeto
+
+Material de estudo, mantido como registro do aprendizado. Nem todo exercício está necessariamente completo ou revisado — o `exercicio40.php`, por exemplo, está bem mais enxuto que os demais.
+
+Autor: Silvio Calixto da Silva — [LinkedIn](https://www.linkedin.com/in/silviocalixto/)
